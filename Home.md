@@ -11,3 +11,4 @@ The ingredients:
 * Azure Functions
 * Microsoft Flow
 
+Description in this article: https://lnkd.in/fHNDeHA
